@@ -1,5 +1,24 @@
-# VeriPact Desk
+<p align="center">
+  <img src="assets/logo.png" alt="VeriPact Desk Logo" width="130">
+</p>
 
+<h1 align="center">VeriPact Desk</h1>
+
+<p align="center">
+  Secure Messaging · Verified Identities · Verifiable Agreements
+</p>
+
+<p align="center">
+  <a href="https://veripact.errorcatchers.com/">Official Website</a>
+  &nbsp;•&nbsp;
+  <a href="https://github.com/malkalzaben/VeriPactDesk-Demo/releases">Download</a>
+  &nbsp;•&nbsp;
+  <a href="PRIVACY.md">Privacy</a>
+  &nbsp;•&nbsp;
+  <a href="SECURITY.md">Security</a>
+</p>
+
+---
 **Encrypted messaging for Windows with identity review and verifiable conversation receipts.**
 
 Two people can review the same conversation, confirm it independently, and export a record of what they agreed to. Either participant can later check a receipt against the original sealed record, even after the pair has started a new conversation.
