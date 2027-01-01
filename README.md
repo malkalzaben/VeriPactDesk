@@ -84,6 +84,10 @@ Get-FileHash .\VeriPact-Setup-v1.0.0-Demo.exe -Algorithm SHA256
 - **Author:** [LinkedIn](https://www.linkedin.com/in/malek-al-zaben) · [Website](https://malekalzaben.odoo.com/who-am-i)
 
 ---
+### Development Note
+AI-assisted development tools were used to support coding, troubleshooting, and documentation.
+System architecture, integration, configuration, and manual testing were directed and verified by the author.
+---
 
 ## License
 
