@@ -14,7 +14,7 @@ This public repository hosts the product overview, security model, and Windows d
 
 ## Download and verify
 
-Download [VeriPact-Setup-v1.0.0-Demo.exe](https://veripact.errorcatchers.com/VeriPact-Setup-v1.0.0-Demo.exe) from the official site or use [GitHub Releases](https://github.com/malkalzaben/VeriPactDesk-Demo/releases). The self-contained package includes the .NET runtime.
+Download [VeriPact-Setup-v1.0.0-Demo.exe](https://veripact.errorcatchers.com/) from the official site or use [GitHub Releases](https://github.com/malkalzaben/VeriPactDesk-Demo/releases). The self-contained package includes the .NET runtime.
 
 Before running the installer, open PowerShell in the download folder and compare its SHA-256 checksum with the published value.
 
