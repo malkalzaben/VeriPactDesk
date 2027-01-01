@@ -1,71 +1,98 @@
-VeriPact Desk — Proprietary Software & Evaluation License
-Copyright (c) 2026–2027 Malek Ahmad Al Zaben. All rights reserved.
+VeriPact Desk - Proprietary Software and Evaluation License
+Copyright (c) 2026-2027 Malek Ahmad Al Zaben. All rights reserved.
 
 1. Scope
-This license applies to the contents of the VeriPactDesk-Demo repository
-(https://github.com/malkalzaben/VeriPactDesk-Demo), including the official
-evaluation installer (VeriPact-Setup-v1.0.0-Demo.exe), compiled binaries,
-documentation, text, and visual assets published by the copyright holder.
-No license is granted to any underlying source code, which remains private,
-confidential, and unpublished.
 
-2. Limited Evaluation Grant
-Subject to compliance with this license, the copyright holder grants you a
-limited, non-exclusive, non-transferable, non-sublicensable, revocable,
-royalty-free license to download, install, and execute the official demo
-build solely for personal, academic, or technical evaluation purposes.
+This license covers the official VeriPact Desk demo installer, compiled
+application, documentation, text, and visual assets that the copyright
+holder distributes through the VeriPactDesk-Demo repository or the
+official website at https://veripact.errorcatchers.com/.
+
+The application source code remains private. This license grants no
+rights to that source code. Third-party components are covered by
+Section 5.
+
+2. Evaluation rights
+
+Subject to these terms, the copyright holder grants you a limited,
+non-exclusive, non-transferable, non-sublicensable, revocable,
+royalty-free license to download, install, and run the official demo for
+personal, academic, or technical evaluation only. You may read and use
+the accompanying documentation and make the local copies reasonably
+necessary for those purposes. You may share links to the official
+downloads.
+
+Nothing in this license limits rights granted under GitHub's applicable
+terms for public repositories, including viewing and forking repository
+content on GitHub, or rights that applicable law does not allow the
+copyright holder to restrict.
 
 3. Restrictions
-You may NOT, without prior written permission from the copyright holder:
-  a) Copy, redistribute, re-host, mirror, or publish the installer or any
-     repository assets to third-party platforms or distribution channels.
-  b) Sell, rent, lease, sublicense, or use the software for any commercial
-     purpose or production deployment.
-  c) Modify, adapt, translate, or create derivative works based on the
-     software or its documentation.
-  d) Reverse engineer, decompile, disassemble, or attempt to extract source
-     code, internal algorithms, or protected assets, except to the limited
-     extent expressly permitted by mandatory applicable law.
-  e) Remove, obscure, or alter any copyright, ownership, or demo notices.
-  f) Use the software or demo infrastructure for unauthorized access,
-     disruption, abuse, or testing against accounts or data you do not own.
 
-4. Installer Demo EULA
-Installation and use of the Windows desktop executable are additionally
-governed by the Demo EULA and Demo Notice displayed during installation.
-In the event of a conflict regarding use of the executable, the Demo EULA
-shown by the installer controls.
+Except as permitted by this license, applicable third-party terms, or
+mandatory law, you may not do any of the following without prior
+written permission from the copyright holder.
 
-5. Intellectual Property
-All rights, title, and interest in and to VeriPact—including its name,
-branding, logo, interface design, architecture, binaries, and documentation—
-remain the exclusive property of Malek Ahmad Al Zaben. No rights are granted
-by implication, estoppel, or otherwise.
+- Copy, redistribute, mirror, re-host, or republish the software or
+  repository materials.
+- Sell, rent, lease, sublicense, deploy in production, or use the demo
+  for commercial purposes.
+- Modify, translate, adapt, or create derivative works of the software
+  or documentation.
+- Reverse engineer, decompile, disassemble, or attempt to extract the
+  application's private source code or protected assets.
+- Remove or obscure ownership, copyright, or evaluation notices.
 
-6. Third-Party Components
-The self-contained Windows build bundles third-party runtimes and libraries
-that remain governed by their respective third-party license terms. This
-license does not restrict rights granted to you under those separate terms.
+Do not use the demo or its infrastructure to gain unauthorized access,
+interfere with service, or test accounts or data belonging to others.
+Follow the testing guidelines in SECURITY.md. This license does not
+authorize security testing of the hosting infrastructure.
 
-7. No Warranty & Limitation of Liability
-THIS SOFTWARE IS PROVIDED "AS IS" AND "AS AVAILABLE" FOR EVALUATION AND
-DEMONSTRATION PURPOSES ONLY, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO MERCHANTABILITY, FITNESS FOR A
-PARTICULAR PURPOSE, AVAILABILITY, ACCURACY, OR NON-INFRINGEMENT. DO NOT USE
-THIS DEMO BUILD WITH REAL SENSITIVE INFORMATION, PRODUCTION DATA, OR
-ACTUAL PERSONAL IDENTIFICATION DOCUMENTS.
+4. Installer terms
 
-TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, IN NO EVENT SHALL THE
-COPYRIGHT HOLDER BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL,
-EXEMPLARY, OR CONSEQUENTIAL DAMAGES ARISING FROM OR RELATED TO THE USE OF
-OR INABILITY TO USE THIS SOFTWARE OR REPOSITORY.
+The Demo End User License Agreement (EULA) and Demo Notice presented
+during installation also apply to the executable. If the terms conflict
+regarding installation or use of the executable, the installer EULA
+controls. If you do not agree to those terms, do not install the demo.
+
+5. Ownership and third-party software
+
+The copyright holder retains all rights in the original application,
+branding, documentation, and artwork that the copyright holder owns.
+No other rights are granted by implication.
+
+Bundled third-party runtimes and libraries remain subject to their
+respective licenses. Nothing in this license limits the rights granted
+to you under those licenses.
+
+6. Evaluation data and service availability
+
+Use test accounts and fictional data. Do not submit real identification
+documents, confidential agreements, production data, or other sensitive
+information. The demo service may change or become unavailable.
+Do not rely on it as your sole record of an agreement.
+
+7. Disclaimer and limitation of liability
+
+To the maximum extent permitted by applicable law, the demo and
+related materials are provided "as is" and "as available", without
+express or implied warranties, including warranties of merchantability,
+fitness for a particular purpose, availability, accuracy, or
+non-infringement.
+
+To the maximum extent permitted by applicable law, the copyright
+holder will not be liable for direct, indirect, incidental, special,
+exemplary, or consequential damages arising from use of or inability
+to use the demo, service, or repository materials.
 
 8. Termination
-This license terminates automatically without notice if you violate any of
-its terms. Upon termination, you must stop using the software and delete all
-copies of the evaluation installer and installed files in your possession.
 
-9. Permissions & Contact
-For written permission, commercial licensing inquiries, or legal questions:
-  Email: veripactdesktop@gmail.com
-  Repository: https://github.com/malkalzaben/VeriPactDesk-Demo
+Your evaluation rights terminate automatically if you violate these
+terms. Upon termination, stop using the demo, uninstall it, and delete
+copies of the installer and software in your possession or control,
+except where retention is independently permitted or required by law.
+
+9. Permissions and contact
+
+For written permission or commercial licensing inquiries, contact
+veripactdesktop@gmail.com. For security reports, see SECURITY.md.
